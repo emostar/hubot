@@ -16,7 +16,7 @@
 
   "dependencies": {
     "hubot": "1.1.10",
-    "hubot-scripts": "1.1.6",
+    "hubot-scripts": "2.4.5",
     "optparse": "1.0.3"
   }
 }
